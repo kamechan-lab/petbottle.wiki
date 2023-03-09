@@ -1,1 +1,2 @@
-Welcome to the petbottle wiki! please see「概要」!
+作製した背景や目的は「概要」に書いています。  
+学習モデルの設計や教師データについては「CNN設計」に書いています。
